@@ -113,7 +113,7 @@ pub fn forecast(samples: &[(u64, u64)], free: u64) -> Option<Forecast> {
     let per_day = sxy / sxx;
     Some(Forecast {
         per_day,
-        days_left: (per_day > 0.0).then(|| free as f64 / per_day),
+        days_left: (per_day > 0.0).then_some(free as f64 / per_day),
     })
 }
 
