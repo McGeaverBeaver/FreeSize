@@ -48,6 +48,23 @@ the next release.
 - `cargo run -p freesize-hub --example demo` starts a Hub with made-up
   devices on http://127.0.0.1:9090 for trying dashboard changes.
 
+## Unraid store templates (since 2026-12-25)
+
+- All the owner's Unraid Community Applications templates live in one
+  repository, McGeaverBeaver/UnraidTemplates (branch `main`), as Unraid
+  recommends: `ca_profile.xml` at the top, and `templates/freesize.xml`
+  (the plugin), `templates/freesize-hub.xml` and `templates/arrhouse.xml`.
+  It was submitted and auto-approved for Docker apps on 2026-12-25; its
+  apps weren't in the store yet then.
+- FreeSize's source, releases, the `.plg` file and the Hub image stay
+  here. Only the store templates moved.
+- The old templates here (`unraid/freesize-hub.xml` and `unraid/ca/`)
+  stay the live store listings until Unraid switches over. Don't edit,
+  move or delete them until the owner says the switch is done.
+- Make template changes in UnraidTemplates. If a change must also reach
+  current store users before the switch, ask the owner first.
+- Categories must be on Unraid's approved list (`Status:Stable` isn't).
+
 ## Agent skills
 
 ### Issue tracker
